@@ -269,6 +269,7 @@ To do so just do the following Google search but with the resource you're intere
 | [devhunt.org](https://devhunt.org) | Launch platform for developer tools, run by the Hacker News-adjacent dev community |
 | [startupfa.me](https://startupfa.me) | Launch directory with a dofollow link |
 | [startupbase.io](https://startupbase.io) | Community-driven startup directory |
+| [trybeta.club](https://trybeta.club) | Match with software practitioners for private pre-launch testing |
 | [uneed.best](https://uneed.best) | Daily product launch platform for tools and resources |
 | [10words.io](https://10words.io) | Describe your product in ten words |
 | [fazier.com](https://fazier.com) | Product Hunt-style launch board |
