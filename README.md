@@ -263,6 +263,7 @@ To do so just do the following Google search but with the resource you're intere
 | [futurepedia.io](https://futurepedia.io) | Large AI-tool catalog with category browse |
 | [futuretools.io](https://futuretools.io) | Curated AI-tool collection by Matt Wolfe |
 | [toolify.ai](https://toolify.ai) | AI tools directory with strong programmatic-SEO surface area |
+| [toolindex.net](https://toolindex.net) | Curated directory of AI tools, SaaS and developer software |
 | [insidr.ai](https://insidr.ai) | AI tools directory and newsletter |
 | [saasaitools.com](https://saasaitools.com) | Directory of AI-powered SaaS |
 | [foundersdatabase.com](https://foundersdatabase.com) | An AI tools directory where founders list their products and AI workflows |
