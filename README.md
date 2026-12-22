@@ -256,6 +256,7 @@ To do so just do the following Google search but with the resource you're intere
 | [techpluto.com](https://www.techpluto.com/submit-a-startup) | Platform to showcase innovative startups and tech news |
 | [thestartuppitch.com](https://thestartuppitch.com/post-a-beta-pitch) | Come pitch your startup to the world |
 | [sideprojectors.com](https://www.sideprojectors.com) | Marketplace to buy and sell side projects |
+| [debark.io](https://debark.io) | Marketplace to buy and sell websites, SaaS, apps and games |
 | [launchingnext.com](https://www.launchingnext.com) | New startups and ideas |
 | [startupranking.com](https://www.startupranking.com) | New startups and ideas |
 | [awesomeindie.com](https://awesomeindie.com) | Products made by independent makers and creators |
