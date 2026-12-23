@@ -50,6 +50,7 @@ Free web-resources you may want to use to promote your next startup.
 | [getapp.com](https://getapp.com) | Gartner Digital Markets sister to Capterra |
 | [softwareadvice.com](https://softwareadvice.com) | Third Gartner property |
 | [saasworthy.com](https://saasworthy.com) | Software discovery and comparison platform with category rankings |
+| [launchmention.com](https://launchmention.com/submit) | Submit a software product for free to a directory organized by task |
 | [tekpon.com](https://tekpon.com) | SaaS marketplace and review platform with podcasts and roundups |
 | [awwwards.com](https://awwwards.com) | Premier web-design awards |
 | [onepagelove.com](https://onepagelove.com) | Gallery for one-page websites |
