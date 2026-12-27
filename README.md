@@ -273,6 +273,7 @@ To do so just do the following Google search but with the resource you're intere
 | [10words.io](https://10words.io) | Describe your product in ten words |
 | [fazier.com](https://fazier.com) | Product Hunt-style launch board |
 | [microlaunch.net](https://microlaunch.net) | Launch platform for indie and micro-SaaS products |
+| [rankinpublic.xyz](https://rankinpublic.xyz) | Startup & SaaS launch leaderboard (DR 55) with free listing, free dofollow upgrade, and keyless Agent API (`/api/agent/submit`, `/llms.txt`) |
 | [pitchwall.co](https://pitchwall.co) | Launch and upvote platform for startups |
 | [tinylaun.ch](https://tinylaun.ch) | Fast, no-frills launch board popular with indie hackers |
 | [kagi.com](https://kagi.com) | Kagi's Small Web surfaces fresh posts from personal blogs and independent sites |
