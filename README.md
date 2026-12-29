@@ -36,6 +36,7 @@ Free web-resources you may want to use to promote your next startup.
 | [saashub.com](https://www.saashub.com) | SaaSHub - Software alternatives and reviews |
 | [angel.co](https://angel.co) | Where the world meets startups |
 | [alternativeto.net](https://alternativeto.net) | Crowd-sourced software recommendations |
+| [altworthy.com](https://altworthy.com/submit) | List your software as an alternative to a Big Tech app |
 | [indiehackers.com](https://www.indiehackers.com) | Indie Hackers |
 | [evernote.design](https://www.evernote.design/) | All in one bookmark links for designer |
 | [pagecollective.com](https://pagecollective.com/) | Landing page design inspirations |
