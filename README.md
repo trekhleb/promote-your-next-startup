@@ -287,6 +287,9 @@ To do so just do the following Google search but with the resource you're intere
 | [text.blogosphere.app](https://text.blogosphere.app) | A live feed of fresh posts from independent blogs across the web |
 | [indieblog.page](https://indieblog.page) | Discover the indie web one blog post at a time with a random-blog button |
 | [hnpwd.github.io](https://hnpwd.github.io) | A community-maintained directory of personal websites belonging to Hacker News users |
+| [itjustclicked.com](https://itjustclicked.com/get-listed) | Shortlists of software, AI tools and agencies, sorted by the buyer they suit. Free to submit, paid to be listed |
+| [aiagentindex.com](https://aiagentindex.com/get-listed/) | Directory of AI agents, agent tools and MCP servers. Free to submit, paid to be listed |
+| [lister.ai](https://www.lister.ai/companies) | Top 10 rankings of AI tools, SaaS and agencies. Free to submit, paid to be listed |
 
 ## Other suggestions
 
