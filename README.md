@@ -34,6 +34,7 @@ Free web-resources you may want to use to promote your next startup.
 | ---- | ----- |
 | [producthunt.com](https://www.producthunt.com) | The best new products in tech |
 | [saashub.com](https://www.saashub.com) | SaaSHub - Software alternatives and reviews |
+| [affililist.com](https://www.affililist.com/submit) | AffiliList - Curated directory of 1,000+ verified SaaS and tech affiliate programs |
 | [angel.co](https://angel.co) | Where the world meets startups |
 | [alternativeto.net](https://alternativeto.net) | Crowd-sourced software recommendations |
 | [indiehackers.com](https://www.indiehackers.com) | Indie Hackers |
