@@ -37,6 +37,7 @@ Free web-resources you may want to use to promote your next startup.
 | [angel.co](https://angel.co) | Where the world meets startups |
 | [alternativeto.net](https://alternativeto.net) | Crowd-sourced software recommendations |
 | [indiehackers.com](https://www.indiehackers.com) | Indie Hackers |
+| [venture-pitch-online.com](https://venture-pitch-online.com/en/directory-apply) | Free bilingual (EN/JP) global startup directory for founders eyeing the Japan market (no account required) |
 | [evernote.design](https://www.evernote.design/) | All in one bookmark links for designer |
 | [pagecollective.com](https://pagecollective.com/) | Landing page design inspirations |
 | [admiretheweb.com](https://www.admiretheweb.com/) | The very best in the web design inspiration |
