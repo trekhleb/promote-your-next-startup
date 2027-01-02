@@ -293,6 +293,7 @@ To do so just do the following Google search but with the resource you're intere
 ### Other collections
 
 - [submit.co](https://submit.co/) - where to get press coverage for your startup
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - curated B2B directory of 90+ white-label SaaS platforms for agencies with free verified vendor claims
 
 ### SubReddits
 
